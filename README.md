@@ -1,0 +1,1 @@
+# alkfejl_zh3_minta_megoldas
