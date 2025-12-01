@@ -2,10 +2,11 @@
 
 asp.net core web app (m-v-c) //ilyen porojektet kell létrehozni
 
-Nugets: -Microsoft.EntityFrameworkCore 		9.0.10 //ezekkel a verziokkal fog mukodni
-	-Microsoft.EntityFrameworkCore.Sqlite   9.0.10
-	-Microsoft.EntityFrameworkCore.Tools	9.0.10
-	-Microsoft.EntityFrameworkCore.Design   9.0.10 // nem muszaly
+Nugets: 
+    -Microsoft.EntityFrameworkCore 		9.0.10 //ezekkel a verziokkal fog mukodni
+    -Microsoft.EntityFrameworkCore.Sqlite   9.0.10
+    -Microsoft.EntityFrameworkCore.Tools	9.0.10
+    -Microsoft.EntityFrameworkCore.Design   9.0.10 // nem muszaly
 
 mappak letrehozasa: DB, Context
 
